@@ -1,6 +1,5 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Layout from "../components/layout/Layout";
-import Home from "../pages/Home";
 import Login from "../pages/Login";
 import Signup from "../pages/Signup";
 import Dashboard from "../pages/Dashboard";
@@ -18,10 +17,7 @@ const createRouter = () => {
         </ProtectedRoute>
       ),
       children: [
-        {
-          path: "/home",
-          element: <Home />,
-        },
+        
         {
           path: "/dashboard",
           element: <Dashboard />,
